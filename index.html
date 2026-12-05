@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3E5641">
+  <meta name="description" content="Titi, energía calmada para acompañar tu rutina. Consulta disponibilidad y solicita tu pedido.">
+  <title>Titi · Energía Calmada</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <a class="brand" href="#inicio" aria-label="Titi, inicio"><span class="brand-mark" aria-hidden="true">t</span><span>Titi<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#producto">La bebida</a><a href="#tiendas">Dónde encontrarla</a><a class="nav-order" href="#pedido">Pedir</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sun-icon" aria-hidden="true">☼</span> Tu ritmo, con calma</p>
+        <h1>Energía tranquila para <em>tu día.</em></h1>
+        <p class="lead">Para estudiar, entrenar o seguir con tu rutina. Conoce Titi y encuentra tu punto de venta más cercano.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#pedido">Solicitar pedido <span aria-hidden="true">↗</span></a><a class="text-link" href="#producto">Conocer Titi <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-price"><span class="price-dot"></span><span>₡1,500 <small>por unidad</small></span></div>
+      </div>
+      <div class="hero-visual"><img src="outputs/titi-wellness.png" alt="Titi Wellness junto a un vaso con hielo sobre una mesa de madera bañada por luz de mañana"><span class="image-caption">Una pausa rica, a tu ritmo.</span></div>
+      <span class="decor-leaf leaf-one" aria-hidden="true"></span><span class="decor-leaf leaf-two" aria-hidden="true"></span>
+    </section>
+
+    <section class="product-section" id="producto">
+      <div class="container product-inner">
+        <div class="section-heading"><p class="eyebrow">Una energía más amable</p><h2>Un momento para <em>enfocarte</em><br>y seguir a tu manera.</h2><p>Titi combina cafeína de origen natural con L-teanina, en una bebida de inspiración natural con sabores cálidos.</p></div>
+        <div class="benefit-grid">
+          <article class="benefit"><span class="benefit-icon">01</span><h3>Para tu rutina</h3><p>Acompaña esos momentos de estudio, movimiento y tareas del día.</p></article>
+          <article class="benefit"><span class="benefit-icon">02</span><h3>Enfoque con calma</h3><p>Una propuesta con cafeína natural y L-teanina. Cada persona puede sentirla distinto.</p></article>
+          <article class="benefit"><span class="benefit-icon">03</span><h3>Ingredientes conocidos</h3><p>Una base ligera, vitaminas B, electrolitos y un toque cálido de especias o cítricos.</p></article>
+        </div>
+        <div class="faq-wrap"><div><p class="eyebrow">Respuestas sencillas</p><h2 class="faq-title">Preguntas frecuentes</h2></div>
+          <div class="faq-list">
+            <details><summary>¿Cuándo puedo tomar Titi?</summary><p>Elige el momento que mejor acompañe tu estudio, entrenamiento o rutina. Revisa las indicaciones de la etiqueta y considera tu sensibilidad personal a la cafeína.</p></details>
+            <details><summary>¿Qué diferencia a Titi de los estimulantes tradicionales?</summary><p>Titi propone combinar cafeína de origen natural con L-teanina, en un perfil de sabor cálido. No promete evitar bajones: la experiencia varía entre personas.</p></details>
+            <details><summary>¿Qué ingredientes tiene?</summary><p>La propuesta contempla agua purificada o de coco ligera, té verde, guayusa o matcha suave, L-teanina, vitaminas B6 y B12, electrolitos, especias o cítricos y un endulzante suave. Confirma la fórmula final en la etiqueta del producto.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="availability-section" id="tiendas">
+      <div class="container">
+        <div class="availability-heading"><div><p class="eyebrow">Encuéntrala cerca</p><h2>¿Dónde hay Titi?</h2><p>Disponible en todos los establecimientos indicados.</p></div><label class="filter-label" for="store-filter">Filtrar supermercados<select id="store-filter"><option value="todos">Todos los supermercados</option><option value="walmart">Walmart</option><option value="pricesmart">PriceSmart</option><option value="automercado">Auto Mercado</option><option value="ampm">AMPM</option></select></label></div>
+        <div class="store-grid" id="store-list" aria-live="polite">
+          <article class="store-card" data-store="walmart"><span class="store-initial">W</span><div><h3>Walmart</h3><p><span class="availability-dot"></span> Disponible</p></div><span class="store-arrow" aria-hidden="true">↗</span></article>
+          <article class="store-card" data-store="pricesmart"><span class="store-initial">P</span><div><h3>PriceSmart</h3><p><span class="availability-dot"></span> Disponible</p></div><span class="store-arrow" aria-hidden="true">↗</span></article>
+          <article class="store-card" data-store="automercado"><span class="store-initial">A</span><div><h3>Auto Mercado</h3><p><span class="availability-dot"></span> Disponible</p></div><span class="store-arrow" aria-hidden="true">↗</span></article>
+          <article class="store-card" data-store="ampm"><span class="store-initial">A</span><div><h3>AMPM</h3><p><span class="availability-dot"></span> Disponible</p></div><span class="store-arrow" aria-hidden="true">↗</span></article>
+        </div>
+        <p class="store-note" id="store-empty" hidden>No encontramos ese supermercado.</p>
+      </div>
+    </section>
+
+    <section class="order-section" id="pedido">
+      <div class="container order-layout">
+        <div class="order-copy"><p class="eyebrow">Sin pago en línea</p><h2>Pide Titi<br><em>a tu manera.</em></h2><p>Cuéntanos cómo contactarte y cuántas unidades quieres. Abriremos WhatsApp con los detalles para que confirmes la solicitud.</p><div class="order-price"><strong>₡1,500</strong><span>por unidad</span></div><p class="quiet-note">El costo y los detalles de entrega se confirman contigo por WhatsApp.</p></div>
+        <form class="order-form" id="order-form">
+          <div class="form-heading"><span class="form-step">Tu solicitud</span><span class="no-charge">Sin cobro</span></div>
+          <label for="customer-name">Nombre</label><input id="customer-name" name="name" autocomplete="name" required maxlength="80" placeholder="Tu nombre">
+          <label for="customer-contact">Celular o correo</label><input id="customer-contact" name="contact" required maxlength="100" placeholder="¿Cómo te contactamos?">
+          <div class="form-row"><div class="quantity-field"><label for="quantity">Unidades</label><div class="quantity-control"><button type="button" id="quantity-minus" aria-label="Quitar una unidad">−</button><input id="quantity" name="quantity" type="number" min="1" max="99" value="1" required><button type="button" id="quantity-plus" aria-label="Agregar una unidad">+</button></div></div><div class="total-field"><span>Total estimado</span><strong id="total">₡1,500</strong></div></div>
+          <label for="fulfillment">Preferencia de retiro o entrega</label><select id="fulfillment" name="fulfillment" required><option value="">Elige una opción</option><option value="Retiro en supermercado">Retiro en supermercado</option><option value="Entrega a domicilio">Entrega a domicilio</option></select>
+          <label class="check-label"><input type="checkbox" id="consent" required><span>Autorizo abrir WhatsApp con estos datos para enviar mi solicitud.</span></label>
+          <p class="form-error" id="form-error" role="alert"></p><button class="button button-primary submit-button" type="submit">Continuar a WhatsApp <span aria-hidden="true">↗</span></button><p class="privacy-note">No guardamos tus datos en esta página. La solicitud se envía solo cuando confirmas el mensaje en WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">t</span><span>Titi<span class="brand-dot">.</span></span></a><p>Energía calmada, a tu ritmo.</p><a href="#pedido">Solicitar pedido ↑</a></div></footer>
+</body>
+</html>
